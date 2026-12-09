@@ -5,6 +5,8 @@
   </picture>
 </p>
 
+> This repository is a fork of [NandhaKishorM/laya](https://github.com/NandhaKishorM/laya), developed by Convai Innovations. The badges below link to upstream releases, documentation, and model resources. See [LICENSE](LICENSE) for the source code license.
+
 **Multilingual, non-autoregressive System 1 decision engine.** Typed decisions over 100+ languages in a single forward pass — 33 ms — trained with reinforcement learning against strictly proper scoring rules (RLCD), with a router that picks the right checkpoint per request.
 
 <div align="center">
