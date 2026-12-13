@@ -7,7 +7,12 @@
 let
   laya = python3Packages.buildPythonPackage {
     pname = "laya";
-    version = "0.3.4";
+    # pyproject.toml is the source of truth for this string. Reading it here would
+    # need an eval-time TOML import; instead the equality is enforced from the Python
+    # side, where tests/test_packaging.py compares all three declarations (this one,
+    # pyproject.toml and laya.__version__) and fails CI when they diverge. Nothing
+    # did, which is how this sat at 0.3.4 while the package reached 0.3.20.
+    version = "0.6.0";
     src = ../.;
     format = "setuptools";
     propagatedBuildInputs = with python3Packages; [
@@ -16,6 +21,9 @@ let
       safetensors
       huggingface-hub
       numpy
+      cryptography # verifies signed policies exported from Embedding Studio
+      # vegaml (a core dependency since 0.4.23) is not in nixpkgs. Everything but
+      # `laya.Agent(vegaml=True)` works without it, and that call names what to install.
     ];
     # Every test loads a checkpoint from the Hub -> needs network + a GPU.
     doCheck = false;
