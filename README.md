@@ -5,6 +5,8 @@
   </picture>
 </p>
 
+> This repository is a fork of [NandhaKishorM/laya](https://github.com/NandhaKishorM/laya). The badges and results below refer to the upstream project, not to independently verified releases or benchmarks for this fork. See [LICENSE](LICENSE) for the source code license.
+
 <p align="center"><b>Typed decisions for agents and workflows, in one forward pass, on your own machine.</b><br/>
 Text, images, audio and video. 73k tokens of context. Calibrated probabilities, and an honest "I should not decide".</p>
 
